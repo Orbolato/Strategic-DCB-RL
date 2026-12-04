@@ -8,6 +8,7 @@ The work was selected as a **DASC 2026 Student Research Competition finalist** (
 
 ## Public materials
 
+- Published paper / DOI: https://doi.org/10.1109/dasc70579.2026.11788058
 - Project page: https://orbolato.github.io/Strategic-DCB-RL/
 - Paper PDF: https://orbolato.github.io/Strategic-DCB-RL/paper.pdf
 - Poster: https://orbolato.github.io/Strategic-DCB-RL/poster.pdf
